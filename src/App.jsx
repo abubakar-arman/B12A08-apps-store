@@ -3,6 +3,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import States from './components/States'
 import TopApps from './components/TopApps'
+import Footer from './components/Footer'
 
 function App() {
 
@@ -12,6 +13,7 @@ function App() {
       <Hero />
       <States />
       <TopApps />
+      <Footer />
     </div>
   )
 }
