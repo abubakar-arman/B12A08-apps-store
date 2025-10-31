@@ -4,14 +4,14 @@ import logo from '../assets/logo.png'
 const Footer = () => {
     return (
         <div className='bg-cyan-950 text-white px-10 py-10 mt-10'>
-            <div className="flex justify-between border-b-1 border-gray-600 pb-3">
-                <div className="">
+            <div className="flex flex-col lg:flex-row justify-between border-b-1 border-gray-600 pb-3">
+                <div className="text-center lg:text-left">
                     <a className="btn btn-ghost text-xl">
                         <img src={logo} className="size-10" alt="" />
                         <span className="text-white">APPS.STORE</span>
                     </a>
                 </div>
-                <div className="space-y-2 text-center">
+                <div className="space-y-2 flex flex-col mt-10 justify-center items-center">
                     <p className="">Socal Links</p>
                     <div className="text-cyan-950 flex gap-3">
                         <a href=""><span className='bg-white size-6 rounded-full inline-flex items-center justify-center'><FaXTwitter /></span></a>
