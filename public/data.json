@@ -1,0 +1,362 @@
+[
+  {
+    "image": "r3TfuTEkPgg0jv5tVse5SqseSN31-yOhKGdBshdxNbdlvt0_bTC2QAKaxfcnj4_8gg=w480-h960-rw.webp",
+    "title": "Pixel Art Painter",
+    "companyName": "Creative Canvas Inc.",
+    "id": 1,
+    "description": "Create stunning pixel art with an intuitive interface and powerful tools.",
+    "size": 45,
+    "reviews": 12450,
+    "ratingAvg": 4.8,
+    "downloads": 580000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 180 },
+      { "name": "3 star", "count": 450 },
+      { "name": "4 star", "count": 3700 },
+      { "name": "5 star", "count": 7900 }
+    ]
+  },
+  {
+    "image": "TNvrQ6wgk1xE6B7KO-eIM7Un71gfoqcSl6vWmSEIbMeGYEELXwmXhHn3JgMbG1QspGD-=w480-h960-rw.webp",
+    "title": "Astro Navigator",
+    "companyName": "Stellar Maps Co.",
+    "id": 2,
+    "description": "Explore the night sky with real-time star charts and planet tracking.",
+    "size": 120,
+    "reviews": 8900,
+    "ratingAvg": 4.5,
+    "downloads": 310000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 4500 }
+    ]
+  },
+  {
+    "image": "qqNJhx8AP7Dv2bZ3sEulKi6OP545DQDbJOSIh6uncFIzraFMs0r1xzbbuYbqWgkgWxM=w480-h960-rw.webp",
+    "title": "Budget Tracker Pro",
+    "companyName": "Financial Tools LLC",
+    "id": 3,
+    "description": "Manage your finances effortlessly with budgeting and expense tracking.",
+    "size": 30,
+    "reviews": 35600,
+    "ratingAvg": 4.9,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 390 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 30000 }
+    ]
+  },
+  {
+    "image": "h2sa4hTfYb-G8LOjDs5Fl1gOoHqJzAwNfe2iHGEpV5WG4JMM_WEPDItogUUGNOh3Wc9BwIg_KO8Srkk1tnkGaQ=w480-h960-rw.webp",
+    "title": "Zen Focus Timer",
+    "companyName": "Mindful Software",
+    "id": 4,
+    "description": "Pomodoro timer with ambient sounds to help you stay focused and productive.",
+    "size": 60,
+    "reviews": 5100,
+    "ratingAvg": 4.6,
+    "downloads": 220000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 550 },
+      { "name": "4 star", "count": 1900 },
+      { "name": "5 star", "count": 2500 }
+    ]
+  },
+  {
+    "image": "RaPghnItSpSBTDVe556jkYfnApmrTawVdHPusCJOteOpAviCuy-7tQzzNlDDWdL-qsUSA9HwLBWBT52rk9lDcw=w480-h960-rw.webp",
+    "title": "Recipe Remix",
+    "companyName": "Culinary Tech",
+    "id": 5,
+    "description": "Find, save, and remix recipes based on ingredients you have at home.",
+    "size": 85,
+    "reviews": 18200,
+    "ratingAvg": 4.4,
+    "downloads": 750000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 6000 },
+      { "name": "5 star", "count": 9000 }
+    ]
+  },
+  {
+    "image": "GJPX6v-AbCHswKFAwy4yO81BQtZUQ2weLOOo2v0TjbQB9MxMkxjv5pzhF5yE9WyC3w=w480-h960-rw.webp",
+    "title": "World News Digest",
+    "companyName": "Global Info Systems",
+    "id": 6,
+    "description": "Up-to-the-minute news from reliable sources around the world.",
+    "size": 25,
+    "reviews": 45000,
+    "ratingAvg": 4.7,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 350 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 31000 }
+    ]
+  },
+  {
+    "image": "-idqbj4sTnj3CGjvt6V9AHTKwckR4zLihVqkrB9lqR90v_q-vHcmUYkXGx8N-rR2_cs=w480-h960-rw.webp",
+    "title": "Language Leap",
+    "companyName": "Polyglot Solutions",
+    "id": 7,
+    "description": "Learn new languages through interactive lessons and native speaker conversations.",
+    "size": 150,
+    "reviews": 75000,
+    "ratingAvg": 4.3,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 38000 }
+    ]
+  },
+  {
+    "image": "BEcBpiyTBStYcdfWd8eFzoUpsBnSjKV1iMlRfZlPBOFXi1TAhONIHMag9VuVqi2i4w=w480-h960-rw.webp",
+    "title": "Photo Filter Studio",
+    "companyName": "Visual Magic Apps",
+    "id": 8,
+    "description": "Advanced photo editing with hundreds of filters and effects.",
+    "size": 70,
+    "reviews": 98000,
+    "ratingAvg": 4.2,
+    "downloads": 4800000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 3000 },
+      { "name": "3 star", "count": 13000 },
+      { "name": "4 star", "count": 30000 },
+      { "name": "5 star", "count": 50000 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/sEea4-wGeQOIdwR__Eleci4YETUIdn390QNb34csA_h-_3NuLrUhKNLE051H0zQbOr0=w480-h960-rw",
+    "title": "Daily Fitness Coach",
+    "companyName": "Health & Habit Makers",
+    "id": 9,
+    "description": "Personalized workout plans and progress tracking for all fitness levels.",
+    "size": 95,
+    "reviews": 61000,
+    "ratingAvg": 4.7,
+    "downloads": 2900000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 4700 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 35000 }
+    ]
+  },
+  {
+    "image": "5a1x7xsf6AfUBok56A3OxKQqPXzWpKCwtNwP5s9Acg5r914xpcpBY5HIWUdwIgW7JiI=w480-h960-rw.webp",
+    "title": "Secure VPN Link",
+    "companyName": "Privacy Protectors",
+    "id": 10,
+    "description": "Fast and reliable VPN service to keep your online activity secure and private.",
+    "size": 40,
+    "reviews": 21000,
+    "ratingAvg": 4.1,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 7000 },
+      { "name": "5 star", "count": 6500 }
+    ]
+  },
+  {
+    "image": "ioVYKRYBjDZ1kdSYXsv8ehVgBSuRg0mwp-9c9WEJMidk-zgGyinu-EvJIhb-c2hmqsed=w480-h960-rw.webp",
+    "title": "3D Model Viewer",
+    "companyName": "Aperture Tech",
+    "id": 11,
+    "description": "View and annotate 3D models with augmented reality features.",
+    "size": 180,
+    "reviews": 4200,
+    "ratingAvg": 4.0,
+    "downloads": 150000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 1300 },
+      { "name": "5 star", "count": 1100 }
+    ]
+  },
+  {
+    "image": "5rhFvESsFlW5HgrdQpMmK55SdSbSq4e6TqetmS0IwwoJcmmjGY67vchTjD1La4QEoQ=w480-h960-rw.webp",
+    "title": "Travel Planner Go",
+    "companyName": "Wanderlust Software",
+    "id": 12,
+    "description": "Plan your next trip, manage itineraries, and discover local gems.",
+    "size": 55,
+    "reviews": 15000,
+    "ratingAvg": 4.6,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 8000 }
+    ]
+  },
+  {
+    "image": "fdI2iiA5E1bdwtybsEVGTkEmsPy5Swk0XzFatBFKaeqppbe3derOrdFleVAMakBVsSfY=w480-h960-rw.webp",
+    "title": "Cloud Storage Sync",
+    "companyName": "Data Fortress",
+    "id": 13,
+    "description": "Seamlessly sync and backup your files across all your devices.",
+    "size": 35,
+    "reviews": 105000,
+    "ratingAvg": 4.8,
+    "downloads": 6000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 2800 },
+      { "name": "4 star", "count": 30000 },
+      { "name": "5 star", "count": 71000 }
+    ]
+  },
+  {
+    "image": "qw8lAHXaZodAE4c3D1Jkia3V8Np-PxTnyQpUIx439ibABba0L50TVKI4jfY4N4QwzAA=w480-h960-rw.webp",
+    "title": "E-Book Reader Hub",
+    "companyName": "Digital Library Corp",
+    "id": 14,
+    "description": "A feature-rich e-reader supporting multiple formats and customizable views.",
+    "size": 50,
+    "reviews": 29000,
+    "ratingAvg": 4.5,
+    "downloads": 1400000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 3200 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 15000 }
+    ]
+  },
+  {
+    "image": "scDiL_8wFTeApcpPp5PXkmlPGZmC6ft0N_WDzzSNimCm703KBtf-oNKOlwTfr-Bu4Xc4=w480-h960-rw.webp",
+    "title": "Simple To-Do List",
+    "companyName": "Efficiency Labs",
+    "id": 15,
+    "description": "Minimalist task manager for quick and easy list creation.",
+    "size": 15,
+    "reviews": 5500,
+    "ratingAvg": 4.9,
+    "downloads": 250000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 1300 },
+      { "name": "5 star", "count": 4000 }
+    ]
+  },
+  {
+    "image": "Dcc9LxmRj9t_zDK7-95HcSa-vHtt86RTeEHH0vmgdHE11D6cNnIJ9WWVqBTuJk31kcw=w480-h960-rw.webp",
+    "title": "Music Maker Studio",
+    "companyName": "Sonic Arts",
+    "id": 16,
+    "description": "Create and mix your own music tracks with a virtual synthesizer and drum machine.",
+    "size": 210,
+    "reviews": 11000,
+    "ratingAvg": 4.3,
+    "downloads": 490000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 3700 }
+    ]
+  },
+  {
+    "image": "hRyrY3ZYyAchyeM6wAQfKdNhCv4k1nkNuLe3Y27KDs4Kv9pTqMWutfzJS1iqr3IP14pO=w480-h960-rw.webp",
+    "title": "Weather Radar Live",
+    "companyName": "Climate Watchers",
+    "id": 17,
+    "description": "Accurate, real-time weather radar and 10-day forecasts.",
+    "size": 42,
+    "reviews": 68000,
+    "ratingAvg": 4.7,
+    "downloads": 3200000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 44000 }
+    ]
+  },
+  {
+    "image": "9Q_fxr4mZhHoYQyYriRtHJt2-KbWDSD8jdwy25C916x6QKCkOIgvcl87VPMcIQZGnPblhT1rEcWuGCMcJy4uxhI=w480-h960-rw.webp",
+    "title": "Mobile Gaming Arena",
+    "companyName": "Arcade Masters",
+    "id": 18,
+    "description": "A collection of classic arcade games with modern twists and online leaderboards.",
+    "size": 110,
+    "reviews": 125000,
+    "ratingAvg": 3.9,
+    "downloads": 7500000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 7000 },
+      { "name": "3 star", "count": 28000 },
+      { "name": "4 star", "count": 40000 },
+      { "name": "5 star", "count": 45000 }
+    ]
+  },
+  {
+    "image": "kUvIK3GzTaslHEdJSwHhWtLnf_uUlfd4wY_8fSrWU2h4qSSlQoXsoQk16hxISAVrzAt9vzzmdmNIKQhzlHrl=w480-h960-rw.webp",
+    "title": "Home Security Monitor",
+    "companyName": "Sentinel Systems",
+    "id": 19,
+    "description": "Connects to your smart home cameras for remote monitoring and alerts.",
+    "size": 80,
+    "reviews": 9200,
+    "ratingAvg": 4.5,
+    "downloads": 400000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 3800 }
+    ]
+  },
+  {
+    "image": "H375iYLkt79YJr_W1ZfKmPSXsDzewjxKpWGaY9J9xBVRim0sBSUDuK6y5UF_vJmYzVc=w480-h960-rw.webp",
+    "title": "Quick File Compressor",
+    "companyName": "Utility Tools Pro",
+    "id": 20,
+    "description": "Compress and decompress various file types quickly and efficiently.",
+    "size": 28,
+    "reviews": 16000,
+    "ratingAvg": 4.6,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 9000 }
+    ]
+  }
+]
