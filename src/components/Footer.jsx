@@ -11,7 +11,7 @@ const Footer = () => {
                         <span className="text-white">APPS.STORE</span>
                     </a>
                 </div>
-                <div className="space-y-2 flex flex-col mt-10 justify-center items-center">
+                <div className="space-y-2 flex flex-col mt-10 lg:mt-0 justify-center items-center">
                     <p className="">Socal Links</p>
                     <div className="text-cyan-950 flex gap-3">
                         <a href=""><span className='bg-white size-6 rounded-full inline-flex items-center justify-center'><FaXTwitter /></span></a>

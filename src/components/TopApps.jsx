@@ -10,7 +10,7 @@ const TopApps = () => {
         <div className="flex flex-col items-center justify-center gap-3 mt-10">
             <h3 className="text-4xl font-bold">Trending Apps</h3>
             <p className="text-slate-500">Explore All Trending Apps on the Market developed by us</p>
-            <div className="cards grid grid-cols-1 lg:grid-cols-4 gap-2 lg:w-10/12 ">
+            <div className="cards grid grid-cols-1 lg:grid-cols-4 gap-2 w-10/12">
                 {dataSliced.map((item, i) => (
                     <div key={i} className="card lg:w-72 p-3 shadow-md flex flex-col justify-center items-center gap-3">
                         <img className="rounded-lg size-50 object-cover" src={'images/'+item.image} alt="" />
