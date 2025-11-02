@@ -6,7 +6,7 @@ const Navbar = () => {
     const navLinks = [
         { title: 'Home', path: '/' },
         { title: 'Apps', path: '/all-apps' },
-        { title: 'Installation', path: '/installation' }
+        { title: 'Installation', path: '/installed-apps' }
     ]
     return (
         <div className="navbar bg-base-100 shadow-sm">

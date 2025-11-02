@@ -5,6 +5,7 @@ import AllApps from '../pages/AllApps.jsx'
 import AppDetail from '../pages/AppDetail.jsx'
 import AppNotFound from '../pages/AppNotFound.jsx'
 import PageNotFound from "../pages/PageNotFound.jsx"
+import InstalledApps from "../pages/InstalledApps.jsx"
 
 const router = createBrowserRouter([
     {
@@ -32,6 +33,11 @@ const router = createBrowserRouter([
                     const app = data.find(item => item.id === Number(params.id))
                     return app || null
                 }
+            },
+            {
+                path: '/installed-apps',
+                element: <InstalledApps />,
+                loader: () => fetch('/data.json').then(res => res.json()).then(data => data)
             },
             {
                 path: '/app-not-found',
