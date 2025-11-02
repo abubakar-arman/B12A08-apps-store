@@ -1,2 +1,9 @@
 @import "tailwindcss";
 @plugin "daisyui";
+
+a.active {
+    @apply 
+    text-purple-700/80 
+    border-b-3 
+    rounded-b-none
+}

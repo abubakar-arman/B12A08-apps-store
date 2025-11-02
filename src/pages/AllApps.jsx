@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
-import { useLoaderData } from 'react-router';
+import { useLoaderData, useNavigate } from 'react-router';
 import { FaDownload, FaSearch, FaStar } from "react-icons/fa";
 
 const AllApps = () => {
     const data = useLoaderData()
     const [apps, setApps] = useState(data)
+    const navigate = useNavigate()
     // console.log(data);
     const handleSearch = (e) => {
         const { value } = e.target
@@ -12,10 +13,11 @@ const AllApps = () => {
         console.log(value);
         const newApps = data.filter(app => app.title.toLowerCase().includes(value.toLowerCase()))
         // console.log(newApps);
-
         setApps(newApps)
-
     }
+    const handleOnClick = id => {{
+        navigate('/app-detail/'+id)
+    }}
 
     return (
         <div className="flex flex-col items-center justify-center gap-3 mt-10">
@@ -39,7 +41,12 @@ const AllApps = () => {
             {apps.length ?
                 <div className="cards grid grid-cols-1 lg:grid-cols-4 gap-2 w-10/12">
                     {apps.map((item, i) => (
-                        <div key={i} className="card lg:w-72 p-3 shadow-md flex flex-col justify-center items-center gap-3">
+                        <div
+                            key={i}
+                            onClick={() => handleOnClick(item.id)}
+                            className="card lg:w-72 p-3 shadow-md flex flex-col justify-center items-center gap-3
+                            hover:shadow-xl hover:scale-105 transition-all duration-300"
+                        >
                             <img className="rounded-lg size-50 object-cover" src={'images/' + item.image} alt="" />
                             <h5 className="font-semibold">{item.title}</h5>
                             <div className="flex justify-between w-9/12">

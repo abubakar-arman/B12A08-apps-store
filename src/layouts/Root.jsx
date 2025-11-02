@@ -1,6 +1,6 @@
 import React from 'react';
 import Navbar from '../components/Navbar';
-import { Outlet } from 'react-router';
+import { Outlet, ScrollRestoration } from 'react-router';
 import Footer from '../components/Footer';
 
 const Root = () => {
@@ -9,6 +9,8 @@ const Root = () => {
             <Navbar />
             <Outlet />
             <Footer />
+
+            <ScrollRestoration />
         </div>
     );
 };

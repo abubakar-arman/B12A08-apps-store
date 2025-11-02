@@ -30,8 +30,8 @@ const router = createBrowserRouter([
         element: <AppDetail />,
         loader: () => {
           return fetch('/data.json')
-          .then(res => res.json())
-          .then(data => data)
+            .then(res => res.json())
+            .then(data => data)
         }
       }
     ]
@@ -40,6 +40,7 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <RouterProvider router={router}>
+    </RouterProvider>
   </StrictMode>,
 )
