@@ -1,17 +1,36 @@
 import React, { useEffect, useState } from 'react';
 import { FaDownload, FaStar } from 'react-icons/fa';
 import { MdRateReview } from 'react-icons/md';
-import { useLoaderData, useParams } from 'react-router';
+import { useLoaderData, useNavigate, useParams } from 'react-router';
 import { toast } from 'react-toastify';
 import { Bar, BarChart, XAxis, YAxis } from 'recharts';
 
 const AppDetail = () => {
-    const data = useLoaderData()
+    const app = useLoaderData()
+
     const { id } = useParams()
     const [installedApps, setInstalledApps] = useState([])
     const [isInstalled, setIsInstalled] = useState(false)
-    // console.log(p);
-    const app = data.find(app => app.id === Number(id))
+    const navigate = useNavigate()
+
+    useEffect(() => {
+        if (!app)
+            navigate('/app-not-found', {replace: true})
+    }, [app, navigate])
+
+    useEffect(() => {
+        let installedApps = JSON.parse(localStorage.getItem('installedApps'))
+        if (!installedApps)
+            installedApps = []
+        setInstalledApps(installedApps)
+    }, [])
+
+    useEffect(() => {
+        if (installedApps.includes(Number(id)))
+            setIsInstalled(true)
+    }, [installedApps, id])
+
+    if(!app) return null
     const {
         image,
         title,
@@ -24,19 +43,6 @@ const AppDetail = () => {
         ratings
     } = app
     // console.log(app);
-
-    useEffect(() => {
-        let installedApps = JSON.parse(localStorage.getItem('installedApps'))
-        if (!installedApps)
-            installedApps = []
-        setInstalledApps(installedApps)
-    }, [])
-
-    useEffect(() => {
-        // console.log('kk',typeof installedApps);
-        if (installedApps.includes(Number(id)))
-            setIsInstalled(true)
-    }, [installedApps, id])
 
     const handleInstall = () => {
         installedApps.push(Number(id))
