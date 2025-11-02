@@ -8,6 +8,7 @@ import States from './components/States.jsx'
 import TopApps from './components/TopApps.jsx'
 import Home from './pages/Home.jsx'
 import AllApps from './pages/AllApps.jsx'
+import AppDetail from './pages/AppDetail.jsx'
 
 const router = createBrowserRouter([
   {
@@ -17,12 +18,21 @@ const router = createBrowserRouter([
       {
         path: '/',
         element: <Home />,
-        loader: () => fetch('data.json').then((res) => res.json()).then(data => data)
+        loader: () => fetch('/data.json').then((res) => res.json()).then(data => data)
       },
       {
         path: '/all-apps',
         element: <AllApps />,
-        loader: () => fetch('data.json').then(res => res.json()).then(data => data)
+        loader: () => fetch('/data.json').then(res => res.json()).then(data => data)
+      },
+      {
+        path: '/app-detail/:id',
+        element: <AppDetail />,
+        loader: () => {
+          return fetch('/data.json')
+          .then(res => res.json())
+          .then(data => data)
+        }
       }
     ]
   }
