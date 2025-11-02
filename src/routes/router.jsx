@@ -4,6 +4,7 @@ import Home from '../pages/Home.jsx'
 import AllApps from '../pages/AllApps.jsx'
 import AppDetail from '../pages/AppDetail.jsx'
 import AppNotFound from '../pages/AppNotFound.jsx'
+import PageNotFound from "../pages/PageNotFound.jsx"
 
 const router = createBrowserRouter([
     {
@@ -35,6 +36,10 @@ const router = createBrowserRouter([
             {
                 path: '/app-not-found',
                 element: <AppNotFound />
+            },
+            {
+                path: '/*',
+                element: <PageNotFound />
             }
         ]
     }
