@@ -1,12 +1,15 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { FaDownload, FaStar } from 'react-icons/fa';
 import { MdRateReview } from 'react-icons/md';
 import { useLoaderData, useParams } from 'react-router';
+import { toast } from 'react-toastify';
 import { Bar, BarChart, XAxis, YAxis } from 'recharts';
 
 const AppDetail = () => {
     const data = useLoaderData()
     const { id } = useParams()
+    const [installedApps, setInstalledApps] = useState([])
+    const [isInstalled, setIsInstalled] = useState(false)
     // console.log(p);
     const app = data.find(app => app.id === Number(id))
     const {
@@ -20,8 +23,28 @@ const AppDetail = () => {
         downloads,
         ratings
     } = app
-    console.log(app);
+    // console.log(app);
 
+    useEffect(() => {
+        let installedApps = JSON.parse(localStorage.getItem('installedApps'))
+        if (!installedApps)
+            installedApps = []
+        setInstalledApps(installedApps)
+    }, [])
+
+    useEffect(() => {
+        // console.log('kk',typeof installedApps);
+        if (installedApps.includes(Number(id)))
+            setIsInstalled(true)
+    }, [installedApps, id])
+
+    const handleInstall = () => {
+        installedApps.push(Number(id))
+        localStorage.setItem('installedApps', JSON.stringify(installedApps))
+        setInstalledApps((prev) => [...prev, Number(id)])
+
+        toast('App Installed Successfully!')
+    }
 
     return (
         <div className='max-w-10/12 mx-auto'>
@@ -49,7 +72,11 @@ const AppDetail = () => {
                             <h3 className="font-extrabold text-3xl">{reviews / 1000}K</h3>
                         </div>
                     </div>
-                    <button className="btn bg-green-700 text-white mt-8">Install Now ({size} MB)</button>
+                    <button
+                        onClick={handleInstall}
+                        disabled={isInstalled}
+                        className="btn bg-green-700 text-white mt-8 disabled:opacity-50 disabled:cursor-not-allowed"
+                    >{isInstalled ? 'Installed' : `Install Now (${size} MB)`}</button>
                 </div>
             </div>
             <div className="mt-10 border-b border-slate-400 pb-5">
