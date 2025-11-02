@@ -58,11 +58,11 @@ const InstalledApps = () => {
             </div>
 
             {apps.length ?
-                <div className="cards grid grid-cols-1 gap-2 w-10/12">
+                <div className="cards grid grid-cols-1 gap-3 w-10/12">
                     {apps.map((item, i) => (
                         <div
                             key={i}
-                            className="card p-3 shadow-md flex flex-row gap-3 justify-between items-center
+                            className="card bg-white p-3 shadow-md flex flex-row gap-3 justify-between items-center
                                 hover:shadow-xl hover:scale-101 transition-all duration-300"
                         >
                             <div className='flex gap-8'>

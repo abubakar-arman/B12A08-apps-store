@@ -1,5 +1,5 @@
 import { FaDownload, FaStar } from "react-icons/fa";
-import { useLoaderData, useNavigate } from "react-router";
+import { Link, useLoaderData, useNavigate } from "react-router";
 
 const TopApps = () => {
     const data = useLoaderData()
@@ -14,17 +14,17 @@ const TopApps = () => {
         <div className="flex flex-col items-center justify-center gap-3 mt-10">
             <h3 className="text-4xl font-bold">Trending Apps</h3>
             <p className="text-slate-500">Explore All Trending Apps on the Market developed by us</p>
-            <div className="cards grid grid-cols-1 lg:grid-cols-4 gap-2 w-10/12">
+            <div className="cards grid grid-cols-1 lg:grid-cols-4 gap-5 w-10/12">
                 {dataSliced.map((item, i) => (
                     <div
                         onClick={() => handleOnClick(item.id)}
                         key={i} 
-                        className="card lg:w-72 p-3 shadow-md flex flex-col justify-center items-center gap-3 
-                        hover:shadow-xl hover:scale-105 transition-all duration-300"
+                        className="card lg:w-72 p-3 bg-white shadow-md flex flex-col justify-center items-center gap-3 
+                        hover:shadow-xl hover:scale-103 transition-all duration-300"
                     >
                         <img className="rounded-lg size-50 object-cover" src={'images/' + item.image} alt="" />
                         <h5 className="font-semibold">{item.title}</h5>
-                        <div className="flex justify-between w-9/12">
+                        <div className="flex justify-between w-5/12 lg:w-9/12">
                             <p className="flex gap-2 items-center text-green-700"><FaDownload /> {item.downloads / 1000000}M</p>
                             <p className="flex gap-2 items-center text-yellow-600"><FaStar /> {item.ratingAvg}</p>
                         </div>
@@ -32,7 +32,7 @@ const TopApps = () => {
                 ))}
 
             </div>
-            <button className="btn bg-linear-to-br from-[#632EE3] to-[#9F62F2] text-white mt-3">Show All</button>
+            <Link to='/all-apps' className="btn bg-linear-to-br from-[#632EE3] to-[#9F62F2] text-white mt-3">Show All</Link>
         </div>
     );
 };

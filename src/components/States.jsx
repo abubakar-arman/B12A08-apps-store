@@ -1,7 +1,7 @@
 const States = () => {
     return (
         <div className="bg-linear-to-br from-[#632EE3] to-[#9F62F2] text-white flex flex-col items-center justify-center py-16">
-            <h3 className="text-4xl text-center font-bold">Trusted by Millions, Built for You</h3>
+            <h3 className="text-4xl text-center font-bold w-9/12">Trusted by Millions, Built for You</h3>
             <div className="flex flex-col lg:flex-row gap-12 lg:gap-40 mt-5">
                 <div className="flex flex-col items-center gap-5">
                     <p className="font-light">Total Downloads</p>

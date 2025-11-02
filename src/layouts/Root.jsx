@@ -6,7 +6,7 @@ import { Bounce, ToastContainer } from 'react-toastify';
 
 const Root = () => {
     return (
-        <div>
+        <div className='bg-indigo-100/50'>
             <Navbar />
             <Outlet />
             <Footer />

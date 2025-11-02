@@ -39,13 +39,13 @@ const AllApps = () => {
             </div>
 
             {apps.length ?
-                <div className="cards grid grid-cols-1 lg:grid-cols-4 gap-2 w-10/12">
+                <div className="cards grid grid-cols-1 lg:grid-cols-4 gap-5 w-10/12">
                     {apps.map((item, i) => (
                         <div
                             key={i}
                             onClick={() => handleOnClick(item.id)}
-                            className="card lg:w-72 p-3 shadow-md flex flex-col justify-center items-center gap-3
-                            hover:shadow-xl hover:scale-105 transition-all duration-300"
+                            className="card lg:w-72 p-3 shadow-md bg-white flex flex-col justify-center items-center gap-3
+                            hover:shadow-xl hover:scale-103 transition-all duration-300"
                         >
                             <img className="rounded-lg size-50 object-cover" src={'images/' + item.image} alt="" />
                             <h5 className="font-semibold">{item.title}</h5>
