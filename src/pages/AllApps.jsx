@@ -1,19 +1,26 @@
 import React, { useState } from 'react';
 import { useLoaderData, useNavigate } from 'react-router';
 import { FaDownload, FaSearch, FaStar } from "react-icons/fa";
+import Spinner from '../components/Spinner';
 
 const AllApps = () => {
     const data = useLoaderData()
     const [apps, setApps] = useState(data)
+    const [isLoading, setIsLoading] = useState(false)
     const navigate = useNavigate()
     // console.log(data);
     const handleSearch = (e) => {
         const { value } = e.target
+        setIsLoading(true)
         // console.log(e.target.name);
-        console.log(value);
-        const newApps = data.filter(app => app.title.toLowerCase().includes(value.toLowerCase()))
-        // console.log(newApps);
-        setApps(newApps)
+        setTimeout(() => {
+            const newApps = data.filter(app => 
+                app.title.toLowerCase().includes(value.toLowerCase())
+            )
+            // console.log(newApps);
+            setApps(newApps)
+            setIsLoading(false)
+        }, 500)
     }
     const handleOnClick = id => {{
         navigate('/app-detail/'+id)
@@ -38,7 +45,10 @@ const AllApps = () => {
                 </div>
             </div>
 
-            {apps.length ?
+            { isLoading ? 
+            <Spinner />
+            :
+            apps.length ?
                 <div className="cards grid grid-cols-1 lg:grid-cols-4 gap-5 w-10/12">
                     {apps.map((item, i) => (
                         <div
