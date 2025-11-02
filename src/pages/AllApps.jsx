@@ -57,7 +57,7 @@ const AllApps = () => {
                     ))}
                 </div>
                 :
-                <h3 className='font-bold text-2xl min-h-screen mt-10'>No App Found</h3>
+                <h3 className='font-bold text-2xl mt-10'>No App Found</h3>
             }
         </div>
     );

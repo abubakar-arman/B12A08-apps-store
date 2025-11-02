@@ -6,9 +6,11 @@ import { Bounce, ToastContainer } from 'react-toastify';
 
 const Root = () => {
     return (
-        <div className='bg-indigo-100/50'>
+        <div className='bg-indigo-100/50 flex flex-col min-h-screen'>
             <Navbar />
-            <Outlet />
+            <main className="grow">
+                <Outlet />
+            </main>
             <Footer />
             <ToastContainer
                 position="top-right"
