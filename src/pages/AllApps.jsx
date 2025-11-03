@@ -29,8 +29,8 @@ const AllApps = () => {
     return (
         <div className="flex flex-col items-center justify-center gap-3 mt-10">
             <h3 className="text-4xl font-bold">Our All Applications</h3>
-            <p className="text-slate-500">Explore All Apps on the Market developed by us. We code for Millions</p>
-            <div className="flex justify-between w-10/12">
+            <p className="text-slate-500 px-5">Explore All Apps on the Market developed by us. We code for Millions</p>
+            <div className="flex flex-col-reverse gap-5 lg:flex-row items-center lg:justify-between w-10/12">
                 <span className="font-bold">({apps.length}) Apps Found</span>
                 <div className='relative'>
                     <FaSearch className='text-gray-500 absolute top-2 left-2' />

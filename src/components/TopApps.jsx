@@ -13,7 +13,7 @@ const TopApps = () => {
     return (
         <div className="flex flex-col items-center justify-center gap-3 mt-10">
             <h3 className="text-4xl font-bold">Trending Apps</h3>
-            <p className="text-slate-500">Explore All Trending Apps on the Market developed by us</p>
+            <p className="text-slate-500 px-5">Explore All Trending Apps on the Market developed by us</p>
             <div className="cards grid grid-cols-1 lg:grid-cols-4 gap-5 w-10/12">
                 {dataSliced.map((item, i) => (
                     <div

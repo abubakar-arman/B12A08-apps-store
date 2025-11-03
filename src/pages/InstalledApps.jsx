@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { FaDownload, FaStar } from 'react-icons/fa';
+import { FaDownload, FaStar, FaTrash } from 'react-icons/fa';
 import { useLoaderData } from 'react-router';
 import { toast } from 'react-toastify';
 
@@ -38,7 +38,7 @@ const InstalledApps = () => {
     return (
         <div className="flex flex-col items-center justify-center gap-3 mt-10">
             <h3 className="text-4xl font-bold">Your Installed Apps</h3>
-            <p className="text-slate-500">Explore All Trending Apps on the Market developed by us</p>
+            <p className="text-slate-500 px-5">Explore All Trending Apps on the Market developed by us</p>
             <div className="flex justify-between w-10/12">
                 <span className="font-bold">({apps.length}) Apps Found</span>
                 <div className='relative'>
@@ -58,7 +58,7 @@ const InstalledApps = () => {
             </div>
 
             {apps.length ?
-                <div className="cards grid grid-cols-1 gap-3 w-10/12">
+                <div className="cards flex flex-col gap-3 w-10/12">
                     {apps.map((item, i) => (
                         <div
                             key={i}
@@ -75,7 +75,7 @@ const InstalledApps = () => {
                                     </div>
                                 </div>
                             </div>
-                            <button className='btn bg-green-700 text-white' onClick={() => handleUninstall(item.id)}>Uninstall</button>
+                            <button className='btn bg-green-700 text-white lg:w-40' onClick={() => handleUninstall(item.id)}><FaTrash /></button>
                         </div>
                     ))}
                 </div>
